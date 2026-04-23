@@ -2260,7 +2260,7 @@
     },
     {
         "chainId": 1,
-        "name": "ZKP Token",
+        "name": "Panther",
         "symbol": "$ZKP",
         "decimals": 18,
         "originTokenAddress": "0x909e34d3f6124c324ac83dcca84b74398a6fa173",
@@ -2275,7 +2275,10 @@
                 "tags": [
                     "pos",
                     "erc20"
-                ]
+               ]
+            }
+        ],
+        "logoURI": "https://polygonscan.com/token/images/pantherzkp2_32.png"
             },
             {
                 "wrappedTokenAddress": "0x2af0bca35e6aba3f9cc2a9d5bab68edc68833bf8",
